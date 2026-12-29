@@ -10,7 +10,7 @@ Du står foran den mektige steinveggen og det glødende rosevinduet på <strong>
   -> bruk_runekrystall ->
   -> landing
 + [🏙️ Gå tilbake over brua til Midtbyen] -> midtbyen.landing
-+ [🛖 Følg kongeveien sørover til hytta ved Langvannet (Ler)] -> langvannet.landing
++ [🛖 Følg kongeveien sørover til hytta ved Langvannet] -> langvannet.landing
 
 = lukket_hall
 På den tunge eikeporten ved Nidarosdomen lyser fire runde fordypninger i steinen. Du har satt på plass <strong>{AntallMesterruner()} av 4 Mesterruner</strong>:

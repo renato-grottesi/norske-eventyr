@@ -9,7 +9,7 @@ Du står dypt inne mellom mosekledde graner og stille skogstjern i <strong>Bymar
   -> bruk_runekrystall ->
   -> landing
 + [🛡️ Gå østover tilbake til Sverresborg] -> sverresborg.landing
-+ [🛖 Følg skogsveien sørover til hytta ved Langvannet (Ler)] -> langvannet.landing
++ [🛖 Følg skogsveien sørover til hytta ved Langvannet] -> langvannet.landing
 + [🏔️ Klatre langs fjellryggen opp mot Vassfjellet] -> vassfjellet.landing
 
 = skog_jakt

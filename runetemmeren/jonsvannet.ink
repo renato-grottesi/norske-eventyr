@@ -10,7 +10,7 @@ Du står ved bredden av det store, blanke <strong>Jonsvannet</strong>. Mellom si
   -> landing
 + [🏡 Gå tilbake til Lilleby] -> lilleby.landing
 + [🏰 Gå opp til Kristiansten festning] -> kristiansten.landing
-+ [🛖 Følg skogsveien sørover til hytta ved Langvannet (Ler)] -> langvannet.landing
++ [🛖 Følg skogsveien sørover til hytta ved Langvannet] -> langvannet.landing
 
 = siv_jakt
 ~ temp r = RANDOM(1, 7)

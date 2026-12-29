@@ -9,7 +9,7 @@ Vinden suser friskt oppe på det snødekte <strong>Vassfjellet</strong> (710 moh
 + {HarKrystallUtvikling()} [✨ Bruk en Runekrystall til utvikling]
   -> bruk_runekrystall ->
   -> landing
-+ [🛖 Gå ned fjellet til hytta ved Langvannet (Ler)] -> langvannet.landing
++ [🛖 Gå ned fjellet til hytta ved Langvannet] -> langvannet.landing
 + [🌲 Følg fjellryggen nordover til Bymarka] -> bymarka.landing
 
 = fjellside_jakt
