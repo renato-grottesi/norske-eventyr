@@ -3,7 +3,7 @@
 = landing
 ~ kart_sted = "kristiansten"
 Du står oppe ved de hvite murene og gamle kanonene på <strong>Kristiansten festning</strong>, med utsikt over hele Trondheim!
-+ [🧱 Utforsk festningsvollene og de mørke kasemattene!] -> utforsk
++ [🧱 Utforsk festningsvollene og de mørke steingangene!] -> utforsk
 + {HarKrystallUtvikling()} [✨ Bruk en Runekrystall til utvikling]
   -> bruk_runekrystall ->
   -> landing
